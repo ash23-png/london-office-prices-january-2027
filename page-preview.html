@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>London Office Prices by Area, January 2027 | FreeOfficeFinder (preview)</title>
+</head>
+<body style="margin:0;background:#fff;">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+.fof-report{--teal:#23606C;--teal-soft:#E4EEEF;--coral:#D6683C;--coral-soft:#F6E3D8;--coral-ink:#8A3A1C;--ink:#121212;--body:#333;--muted:#6B6B6B;--rule:#E1E1E1;--paper:#FBF6EC;--paper-line:#EADFC9;
+  max-width:800px;margin:0 auto;padding:0 16px 48px;color:var(--body);font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.fof-report *{box-sizing:border-box}
+.fof-report h1,.fof-report h2,.fof-report h3,.fof-report h4{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;color:var(--ink);letter-spacing:-.01em;margin:0}
+.fof-report p{margin:0 0 16px}
+.fof-report ul{margin:0 0 18px;padding-left:20px}
+.fof-report li{margin:0 0 8px}
+.fof-report li::marker{color:var(--teal)}
+.fof-report strong{color:var(--ink);font-weight:600}
+.fof-report a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
+.fof-report section{scroll-margin-top:90px}
+.fof-report .fr-kicker{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.fof-report h2{font-size:clamp(26px,4.4vw,34px);line-height:1.15;margin:56px 0 16px;padding-top:18px;border-top:3px solid var(--ink)}
+.fof-report h3{font-size:22px;line-height:1.25;margin:32px 0 10px}
+/* Hero */
+.fof-report .fr-hero{margin:24px 0 0;padding:28px 24px 24px;background:var(--paper);border:1px solid var(--paper-line);border-radius:12px;background-image:radial-gradient(rgba(120,100,70,.06) 1px,transparent 1px);background-size:6px 6px}
+.fof-report .fr-hero h1{font-size:clamp(32px,6vw,48px);line-height:1.08;margin:0 0 16px}
+.fof-report .fr-lede{font-size:19px;line-height:1.55;color:var(--ink);margin:0 0 12px}
+.fof-report .fr-byline{font-size:13px;color:var(--muted);margin:16px 0 0}
+.fof-report .fr-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0 0}
+.fof-report .fr-stat{background:#fff;border:1px solid var(--paper-line);border-radius:10px;padding:14px 14px 12px}
+.fof-report .fr-stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:32px;line-height:1.05;color:var(--teal);font-weight:700;margin-bottom:6px}
+.fof-report .fr-stat.hot b{color:var(--coral)}
+.fof-report .fr-stat span{display:block;font-size:13px;line-height:1.4;color:var(--body)}
+/* Contents */
+.fof-report .fr-nav{margin:20px 0 0;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.fof-report .fr-nav p{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fof-report .fr-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.fof-report .fr-nav li{margin:0}
+.fof-report .fr-nav a{display:inline-block;padding:5px 11px;border:1px solid var(--rule);border-radius:999px;font-size:13.5px;font-weight:500;text-decoration:none;color:var(--ink);background:#fff}
+.fof-report .fr-nav a:hover{border-color:var(--teal);color:var(--teal)}
+/* Key findings */
+.fof-report .fr-findings{list-style:none;padding:0;margin:0;counter-reset:f}
+.fof-report .fr-findings li{counter-increment:f;position:relative;padding:14px 0 14px 46px;border-bottom:1px solid var(--rule);margin:0}
+.fof-report .fr-findings li::before{content:counter(f);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:15px;line-height:30px;text-align:center}
+.fof-report .fr-box{margin:24px 0;padding:18px 20px 6px;background:#F7F9F9;border-left:4px solid var(--teal);border-radius:0 8px 8px 0}
+.fof-report .fr-box h3{font-size:18px;margin:0 0 10px}
+.fof-report .fr-box li{font-size:15.5px}
+/* Reasons */
+.fof-report .fr-reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 20px}
+.fof-report .fr-reason{padding:16px 16px 6px;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.fof-report .fr-reason h3{font-size:18px;margin:0 0 6px}
+.fof-report .fr-reason p{font-size:15.5px;margin:0 0 10px}
+/* Charts */
+.fof-report .fr-chart{margin:4px -16px 12px}
+.fof-report .fr-chart iframe{display:block;width:100%;border:0}
+/* Top 5 */
+.fof-report .fr-top{display:grid;grid-template-columns:64px 1fr;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.fof-report .fr-top:first-of-type{border-top:1px solid var(--rule)}
+.fof-report .fr-rank{grid-row:span 3;font-family:"Source Serif 4",Georgia,serif;font-size:52px;line-height:.9;font-weight:700;color:var(--coral)}
+.fof-report .fr-top h3{margin:0;font-size:24px}
+.fof-report .fr-change{margin:0;font-size:15.5px;color:var(--body)}
+.fof-report .fr-change b{font-family:"Source Serif 4",Georgia,serif;font-size:22px;color:var(--teal);margin-right:6px}
+.fof-report .fr-top p.fr-why{margin:6px 0 0;font-size:16px}
+.fof-report .fr-tag{font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;vertical-align:2px;background:var(--coral-soft);color:var(--coral-ink)}
+/* Photos */
+.fof-report .fr-photo{margin:32px 0;padding:0;aspect-ratio:16/7;border-radius:12px;background:var(--teal-soft);display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:14px;font-weight:600;overflow:hidden}
+.fof-report .fr-photo img{width:100%;height:100%;object-fit:cover;display:block}
+/* Compare tiles */
+.fof-report .fr-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 22px}
+.fof-report .fr-compare div{padding:16px;border-radius:10px;background:var(--paper);border:1px solid var(--paper-line)}
+.fof-report .fr-compare b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.1;color:var(--ink)}
+.fof-report .fr-compare span{font-size:14px;color:var(--muted)}
+.fof-report .fr-compare.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fof-report .fr-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.fof-report .fr-lists div{padding:16px 16px 6px;border:1px solid var(--rule);border-radius:10px}
+.fof-report .fr-lists h3{font-size:17px;margin:0 0 8px}
+.fof-report .fr-lists ol{margin:0 0 10px;padding-left:22px;font-size:15.5px}
+.fof-report .fr-lists li{margin:0 0 4px}
+/* City cards */
+.fof-report .fr-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 8px;font-size:13px;color:var(--muted)}
+.fof-report .fr-cities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 8px}
+.fof-report .fr-city{padding:16px;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.fof-report .fr-city h4{font-size:20px;margin:0}
+.fof-report .fr-city p.fr-price{margin:2px 0 0;font-family:"Source Serif 4",Georgia,serif;font-size:26px;font-weight:700;color:var(--teal);line-height:1.2}
+.fof-report .fr-price small{font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:13px;font-weight:500;color:var(--muted)}
+.fof-report .fr-city p.fr-rankline{margin:2px 0 10px;font-size:13px;color:var(--muted)}
+.fof-report .fr-badges{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.fof-report .fr-badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.6}
+.fof-report .b-fast{background:#B9502C;color:#fff}
+.fof-report .b-rising{background:var(--coral-soft);color:var(--coral-ink)}
+.fof-report .b-steady{background:#EDEDED;color:#4A4A4A}
+.fof-report .b-falling{background:var(--teal-soft);color:var(--teal)}
+.fof-report .b-top{background:var(--teal);color:#fff}
+.fof-report .fr-city p{margin:0;font-size:15px;line-height:1.55}
+/* Quote */
+.fof-report .fr-quote{margin:28px 0;padding:22px 24px;background:var(--paper);border-left:4px solid var(--coral);border-radius:0 10px 10px 0}
+.fof-report .fr-quote p{font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.45;color:var(--ink);margin:0 0 12px}
+.fof-report .fr-quote p+footer{margin-top:4px}
+.fof-report .fr-quote footer{font-size:14px;color:var(--muted)}
+/* Buttons */
+.fof-report .fr-ctas{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.fof-report .fr-btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;background:var(--teal);color:#fff;border:2px solid var(--teal)}
+.fof-report .fr-btn:hover{background:#1B4C56;color:#fff}
+.fof-report .fr-btn.ghost{background:#fff;color:var(--teal)}
+.fof-report .fr-btn.ghost:hover{background:var(--teal-soft);color:var(--teal)}
+/* Methodology */
+.fof-report details{margin:0 0 10px;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.fof-report summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--ink);list-style:none;position:relative;padding-right:40px}
+.fof-report summary::-webkit-details-marker{display:none}
+.fof-report summary::after{content:"+";position:absolute;right:16px;top:10px;font-size:22px;font-weight:400;color:var(--teal)}
+.fof-report details[open] summary::after{content:"\2212"}
+.fof-report details>div{padding:0 16px 6px;font-size:15px}
+.fof-report details li{margin-bottom:6px}
+.fof-report .fr-data{margin:18px 0 0;padding:14px 16px;border-radius:10px;background:var(--teal-soft);font-size:15px}
+.fof-report .fr-data a{font-weight:600;color:var(--teal);text-decoration:none;margin-right:6px}
+.fof-report .fr-data a:hover{text-decoration:underline}
+.fof-report .fr-data span{color:var(--body)}
+.fof-report .fr-credit{margin-top:36px;padding-top:12px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+@media (max-width:700px){
+  .fof-report{font-size:16px}
+  .fof-report .fr-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fof-report .fr-reasons,.fof-report .fr-cities,.fof-report .fr-lists{grid-template-columns:1fr}
+  .fof-report .fr-compare.three{grid-template-columns:1fr}
+  .fof-report .fr-hero{padding:22px 16px 18px}
+  .fof-report .fr-lede{font-size:17.5px}
+  .fof-report .fr-top{grid-template-columns:44px 1fr;gap:2px 12px}
+  .fof-report .fr-rank{font-size:40px}
+  .fof-report .fr-photo{aspect-ratio:16/9}
+}
+@media (max-width:380px){
+  .fof-report .fr-compare{grid-template-columns:1fr}
+  .fof-report .fr-stat b{font-size:28px}
+}
+
+/* January additions: table and skyline chart, same look as the July page */
+.fof-report .fr-tablewrap{overflow-x:auto;margin:12px 0 8px;border:1px solid var(--rule);border-radius:10px}
+.fof-report .fr-table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff}
+.fof-report .fr-table th{position:sticky;top:0;text-align:left;background:var(--paper);color:var(--ink);font-weight:600;padding:9px 10px;border-bottom:1px solid var(--paper-line);white-space:nowrap}
+.fof-report .fr-table td{padding:8px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}
+.fof-report .fr-table tr:last-child td{border-bottom:0}
+.fof-report .fr-note{font-size:13px;color:var(--muted)}
+.fof-report .fr-skybreak{position:relative;left:50%;transform:translateX(-50%);width:min(1100px,calc(100vw - 32px));margin:24px 0 24px}
+.fof-report .fr-skysvg{min-width:1090px}
+/* ===== FOF skyline: wide figure card, safe fallback ===== */
+.fof-report #price-skyline::before{display:none}
+.fof-report #price-skyline{position:static}
+/* the wide figure: centred on the column, never wider than the screen */
+.fof-report #price-skyline .fr-skybreak{width:min(1100px,calc(100vw - 48px));margin:22px 0 14px}
+.fof-report #price-skyline .fr-skyline{
+  border:1px solid var(--paper-line);border-radius:12px;background:var(--paper);
+  box-shadow:0 1px 2px rgba(80,60,20,.06),0 14px 30px -18px rgba(80,60,20,.35)}
+/* the chart's own heavy top rule repeats the section rule above it */
+.fof-report #price-skyline .fr-skysvg rect[y="26"][height="4"]{display:none}
+/* below the card: download link, then the five bands as cards like the stat cards above */
+.fof-report #price-skyline .fr-download{margin:0 0 22px;text-align:left}
+.fof-report #price-skyline>ul{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.fof-report #price-skyline>ul li{margin:0;padding:11px 12px 10px;background:#fff;border:1px solid var(--paper-line);border-top-width:4px;border-radius:10px;font-size:14px;line-height:1.35;color:var(--ink);font-weight:500;text-wrap:balance}
+.fof-report #price-skyline>ul li:nth-child(1){border-top-color:#D6683C}
+.fof-report #price-skyline>ul li:nth-child(2){border-top-color:#ECAB8B}
+.fof-report #price-skyline>ul li:nth-child(3){border-top-color:#1F5663}
+.fof-report #price-skyline>ul li:nth-child(4){border-top-color:#5C99A3}
+.fof-report #price-skyline>ul li:nth-child(5){border-top-color:#C4DCE0}
+@media (max-width:720px){
+  .fof-report #price-skyline .fr-skybreak{width:100%;margin:10px 0 14px}
+  .fof-report #price-skyline>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fof-report #price-skyline>ul li:nth-child(5){grid-column:1/-1}
+}
+@media (max-width:1131px){.fof-report .fr-swipe.fr-swipe-chart{display:block}}
+.fof-report .fr-skybreak::after{content:"";position:absolute;top:1px;right:1px;bottom:14px;width:64px;border-radius:0 9px 0 0;pointer-events:none;background:linear-gradient(to right,rgba(251,246,236,0),rgba(251,246,236,.96));transition:opacity .2s}
+.fof-report .fr-skybreak.is-end::after{opacity:0}
+.fof-report .fr-download{margin:-10px 0 20px;font-size:14px;line-height:1.4}
+.fof-report .fr-download a{color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.fof-report #price-skyline .fr-download a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1.5px solid var(--teal);border-radius:999px;background:#fff;color:var(--teal);font-size:15px;font-weight:600;line-height:1.2;text-decoration:none;transition:background .15s,color .15s}
+.fof-report #price-skyline .fr-download a::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1v9M4 7l4 4 4-4M2 14h12' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1v9M4 7l4 4 4-4M2 14h12' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.fof-report #price-skyline .fr-download a:hover,.fof-report #price-skyline .fr-download a:focus-visible{background:var(--teal);color:#fff}
+.fof-report #price-skyline .fr-download a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fof-report .fr-skyline{scrollbar-width:auto;scrollbar-color:var(--teal) var(--rule)}
+.fof-report .fr-skyline::-webkit-scrollbar{height:12px}
+.fof-report .fr-skyline::-webkit-scrollbar-track{background:var(--rule);border-radius:6px}
+.fof-report .fr-skyline::-webkit-scrollbar-thumb{background:var(--teal);border-radius:6px;border:2px solid var(--rule)}
+.fof-report .fr-swipe{display:none;font-size:13px;color:var(--muted);margin:0 0 6px}
+@media (max-width:720px){.fof-report .fr-skysvg{min-width:1200px}.fof-report .fr-table{font-size:13.5px}.fof-report .fr-table th{white-space:normal;padding:8px 6px;line-height:1.25}.fof-report .fr-table td{padding:8px 6px}.fof-report .fr-swipe{display:block}.fof-report .fr-table th:nth-child(3),.fof-report .fr-table td:nth-child(3){display:none}.fof-report .fr-skybreak{margin:12px 0 16px}}
+.fof-report .fr-skyline{overflow-x:auto;border:1px solid var(--rule);border-radius:10px;background:var(--paper)}
+/* ===== Ranking table: search and sort only (no decoration) ===== */
+.fof-report .fr-tools{display:flex;align-items:center;gap:12px;margin:12px 0 8px;flex-wrap:wrap}
+.fof-report .fr-tools .fr-search{flex:1 1 260px;min-width:0}
+.fof-report .fr-tools input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);padding:10px 14px;border:1px solid #BDBDBD;border-radius:10px;background:#fff}
+.fof-report .fr-tools input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.fof-report .fr-tools .fr-count{margin:0;font-size:13px;color:var(--muted);white-space:nowrap}
+.fof-report .fr-tools .fr-clear{font:inherit;font-size:14px;font-weight:600;color:var(--teal);background:none;border:0;padding:6px 4px;cursor:pointer;text-decoration:underline}
+.fof-report .fr-tools .fr-clear[hidden]{display:none}
+.fof-report .fr-table th button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-weight:600;color:inherit}
+.fof-report .fr-table th button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.fof-report .fr-table th button::after{content:"\2195";font-size:12px;color:#9a9a9a}
+.fof-report .fr-table th[aria-sort="ascending"] button::after{content:"\2191";color:var(--teal)}
+.fof-report .fr-table th[aria-sort="descending"] button::after{content:"\2193";color:var(--teal)}
+.fof-report .fr-table tr[hidden]{display:none}
+.fof-report .fr-table td.fr-none{text-align:center;color:var(--muted);padding:18px 10px}
+.fof-report .fr-table mark{background:#F6E3C2;color:inherit;padding:0 1px;border-radius:2px}
+/* phone: same table, the Area column stays put while you swipe */
+@media (max-width:720px){
+  .fof-report .fr-tablewrap.fr-enh .fr-table th:nth-child(2),.fof-report .fr-tablewrap.fr-enh .fr-table td:nth-child(2){position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--rule)}
+  .fof-report .fr-tablewrap.fr-enh .fr-table th:nth-child(2){background:var(--paper);z-index:2}
+}
+/* ===== phone-only price list (q1) ===== */
+.fof-report .pc-phone{display:none}
+@media (max-width:720px){
+  .fof-report #price-skyline .fr-swipe-chart,.fof-report #price-skyline .fr-skybreak{display:none}
+  .fof-report .pc-phone{display:block;margin:10px 0 14px}
+  .fof-report .pc-card{background:#FBF6EC;border:1px solid var(--paper-line);border-radius:12px;padding:16px 12px 14px;box-shadow:0 1px 2px rgba(80,60,20,.06),0 14px 30px -18px rgba(80,60,20,.35)}
+  .fof-report .pc-title{font-family:'Source Serif 4',Georgia,serif;font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.2px;color:#121212;margin:0 0 6px}
+  .fof-report .pc-sub{font-size:14px;line-height:1.4;color:#6B6B6B;margin:0 0 12px}
+  .fof-report .pc-call{font-size:14.5px;line-height:1.4;color:#333;margin:0 0 10px;padding:9px 11px;background:#fff;border-left:4px solid #1F5663;border-radius:6px}
+  .fof-report .pc-call b{display:block;color:#121212}
+  .fof-report .pc-roofkey{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:#444;margin:0 0 6px}
+  .fof-report .pc-roofkey span{display:inline-flex;align-items:center;gap:6px}
+  .fof-report .pc-k{display:inline-block;width:18px;height:12px;background:#1F5663}
+  .fof-report .pc-kpit{clip-path:polygon(0 0,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,0 100%)}
+  /* band headers double as the legend and stay pinned while scrolling */
+  .fof-report .pc-band{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;margin:14px -12px 0;padding:7px 12px;background:#FBF6EC;border-bottom:1.5px solid var(--c);font:700 14px/1.2 Inter,sans-serif;color:#121212}
+  .fof-report .pc-band i{width:16px;height:16px;border-radius:3px;background:var(--c);flex:none}
+  .fof-report .pc-band[style*="C4DCE0"] i{box-shadow:inset 0 0 0 1px #7FA3AB}
+  /* the street: a dark ground line down the left, buildings lying on it */
+  .fof-report .pc-list{list-style:none;margin:0 0 0 2px;padding:8px 0 4px;border-left:5px solid #121212;
+    background:repeating-linear-gradient(to bottom,transparent 0 31px,transparent 31px 32px)}
+  .fof-report .pc-row{position:relative;display:flex;align-items:center;gap:7px;margin:0 0 5px;padding:0;height:25px}
+  .fof-report .pc-bar{display:block;flex:none;height:25px;width:calc((100% - 135px)*var(--p)/1000);min-width:26px;
+    background-color:var(--c);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='25'%3E%3Crect x='4.5' y='5' width='4' height='4' fill='%23fff' fill-opacity='.45'/%3E%3Crect x='4.5' y='16' width='4' height='4' fill='%23fff' fill-opacity='.45'/%3E%3C/svg%3E");
+    background-size:13px 25px;background-position:3px 0;
+    box-shadow:inset -3px 0 0 rgba(0,0,0,.16),inset 0 -2px 0 rgba(0,0,0,.08)}
+  .fof-report .pc-light .pc-bar{box-shadow:inset -3px 0 0 rgba(0,0,0,.10),inset 0 0 0 1px #7FA3AB}
+  .fof-report .pc-pitched .pc-bar{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);box-shadow:none;min-width:30px}
+  .fof-report .pc-pitched.pc-light .pc-bar{filter:drop-shadow(0 0 .6px #7FA3AB)}
+  .fof-report .pc-lab{font-size:13px;line-height:1.1;white-space:nowrap;color:#121212;min-width:0}
+  .fof-report .pc-name{font-weight:700}
+  .fof-report .pc-price{font-weight:800;color:var(--t);margin-left:2px}
+  /* HIGHEST / LOWEST pins sit above the building, like the desktop pins */
+  .fof-report .pc-pinned{margin-top:20px}
+  .fof-report .pc-pin{position:absolute;left:6px;top:-18px;font-size:10.5px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;color:#FBF6EC;background:#121212;border-radius:4px;padding:2px 6px;line-height:1.2}
+  .fof-report .pc-pin:after{content:"";position:absolute;left:8px;bottom:-4px;border:4px solid transparent;border-bottom:0;border-top-color:#121212}
+  .fof-report .pc-src{font-size:12px;line-height:1.4;color:#555;margin:14px 0 0;padding-top:10px;border-top:1px solid #E3D7BD}
+  .fof-report .pc-src b{display:block;margin-top:4px;color:#121212;font-size:13px}
+}
+
+</style>
+<article class="fof-report">
+
+  <header class="fr-hero">
+    <p class="fr-kicker">FreeOfficeFinder research · January 2027</p>
+    <h1>The True Cost of Renting an Office Across London</h1>
+    <p class="fr-lede"><strong>Central London is still the most expensive place in the capital to rent an office, but prices have moved both ways since July.</strong></p>
+    <p>This report looks at which London areas are the most and least expensive for a desk in a private office, and how prices have changed since July across 61 areas of London.</p>
+    <div class="fr-stats">
+      <div class="fr-stat hot"><b>£998</b><span>monthly price of a desk in Mayfair, the most expensive in our study</span></div>
+      <div class="fr-stat"><b>£219</b><span>monthly price of a desk in Enfield, the cheapest in our study</span></div>
+      <div class="fr-stat"><b>£624</b><span>average monthly price of a desk in central London</span></div>
+      <div class="fr-stat"><b>£340</b><span>average monthly price of a desk elsewhere in London</span></div>
+    </div>
+    <p class="fr-byline">By the FreeOfficeFinder research team</p>
+  </header>
+
+  <div class="fr-box">
+    <h3>How We Did This</h3>
+    <p>Our research uses our own pricing tool, which has recorded desk prices across the office centres we list every quarter since 2015. The latest figures are for January 2027, and we compared them with July 2026 for the same 61 London areas.</p>
+    <p>Full details are provided in the <a href="#methodology">methodology</a> at the end of this report.</p>
+  </div>
+
+  <nav class="fr-nav" aria-label="On this page">
+    <p>On this page</p>
+    <ul>
+      <li><a href="#key-findings">Key findings</a></li>
+      <li><a href="#london">London</a></li>
+      <li><a href="#price-skyline">Prices area by area</a></li>
+      <li><a href="#rankings">How your area ranks</a></li>
+      <li><a href="#changes">What changed since July</a></li>
+      <li><a href="#costs">What it costs you</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+    </ul>
+  </nav>
+
+  <section id="key-findings">
+    <h2>Key Findings</h2>
+    <ol class="fr-findings">
+      <li>A desk in Mayfair costs more than four times as much as one in Enfield, at £998 a month, against £219.</li>
+      <li>The 41 most expensive areas are all in central London, and the 20 cheapest are all outside it.</li>
+      <li>A desk in central London costs £624 a month, against £340 elsewhere in London.</li>
+      <li>Since July, 33 areas got cheaper and 27 got more expensive. One, Piccadilly, stayed at £625.</li>
+      <li>Heathrow had the biggest rise, up 19%, and Canary Wharf the biggest fall, down 12%.</li>
+      <li>Oxford Circus dropped out of the 10 most expensive areas, and King's Cross moved in.</li>
+    </ol>
+  </section>
+
+  <section id="london">
+    <h2>Central London: Still the Capital's Most Expensive Place to Rent an Office</h2>
+    <p>At the top end, a desk in Mayfair costs £998 a month. Outside central London, the most expensive area is Fulham (£441).</p>
+
+    <h3>Central London Costs Almost Double the Rest of the Capital</h3>
+    <div class="fr-compare">
+      <div><b>£624</b><span>average monthly price of a desk in central London</span></div>
+      <div><b>£340</b><span>average monthly price of a desk elsewhere in London</span></div>
+    </div>
+  </section>
+
+  <section id="price-skyline">
+    <h2>London Office Prices, Area by Area</h2>
+    <p class="fr-swipe fr-swipe-chart">Swipe sideways to see every area.</p>
+    <div class="pc-phone" aria-label="Chart: monthly desk price in each London area">
+<div class="pc-card"><h3 class="pc-title">Monthly Price of a Desk in a Private Office, by London Area</h3><p class="pc-sub">January 2027, price per desk per month. Each building is one area: the taller the building, the higher the price.</p>
+<p class="pc-call"><b>Every area elsewhere in London is under £500.</b> Most central London areas are £500 or more.</p>
+<p class="pc-roofkey"><span><i class="pc-k pc-kflat"></i>Flat roof: central London</span><span><i class="pc-k pc-kpit"></i>Pitched roof: elsewhere in London</span></p>
+<h4 class="pc-band" style="--c:#D6683C"><i></i>£700 and over</h4><ol class="pc-list">
+<li class="pc-row pc-flat pc-pinned" style="--p:998;--c:#D6683C;--t:#B03E16"><span class="pc-pin">Highest</span><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Mayfair</span> <b class="pc-price">£998</b></span></li>
+<li class="pc-row pc-flat" style="--p:887;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Soho</span> <b class="pc-price">£887</b></span></li>
+<li class="pc-row pc-flat" style="--p:773;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Victoria</span> <b class="pc-price">£773</b></span></li>
+<li class="pc-row pc-flat" style="--p:766;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Monument</span> <b class="pc-price">£766</b></span></li>
+<li class="pc-row pc-flat" style="--p:762;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Euston</span> <b class="pc-price">£762</b></span></li>
+<li class="pc-row pc-flat" style="--p:746;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">St James&#x27;s</span> <b class="pc-price">£746</b></span></li>
+<li class="pc-row pc-flat" style="--p:710;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">King&#x27;s Cross</span> <b class="pc-price">£710</b></span></li>
+<li class="pc-row pc-flat" style="--p:708;--c:#D6683C;--t:#B03E16"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Covent Garden</span> <b class="pc-price">£708</b></span></li>
+</ol>
+<h4 class="pc-band" style="--c:#ECAB8B"><i></i>£600–699</h4><ol class="pc-list">
+<li class="pc-row pc-flat" style="--p:699;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Marble Arch</span> <b class="pc-price">£699</b></span></li>
+<li class="pc-row pc-flat" style="--p:688;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Bank</span> <b class="pc-price">£688</b></span></li>
+<li class="pc-row pc-flat" style="--p:680;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Southwark</span> <b class="pc-price">£680</b></span></li>
+<li class="pc-row pc-flat" style="--p:679;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Cannon Street</span> <b class="pc-price">£679</b></span></li>
+<li class="pc-row pc-flat" style="--p:664;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Knightsbridge</span> <b class="pc-price">£664</b></span></li>
+<li class="pc-row pc-flat" style="--p:659;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Oxford Circus</span> <b class="pc-price">£659</b></span></li>
+<li class="pc-row pc-flat" style="--p:654;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">London Bridge</span> <b class="pc-price">£654</b></span></li>
+<li class="pc-row pc-flat" style="--p:644;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Baker Street</span> <b class="pc-price">£644</b></span></li>
+<li class="pc-row pc-flat" style="--p:642;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Borough</span> <b class="pc-price">£642</b></span></li>
+<li class="pc-row pc-flat" style="--p:641;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Moorgate</span> <b class="pc-price">£641</b></span></li>
+<li class="pc-row pc-flat" style="--p:638;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Clerkenwell</span> <b class="pc-price">£638</b></span></li>
+<li class="pc-row pc-flat" style="--p:638;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">St Paul&#x27;s</span> <b class="pc-price">£638</b></span></li>
+<li class="pc-row pc-flat" style="--p:637;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Holborn</span> <b class="pc-price">£637</b></span></li>
+<li class="pc-row pc-flat" style="--p:625;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Piccadilly</span> <b class="pc-price">£625</b></span></li>
+<li class="pc-row pc-flat" style="--p:621;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Westminster</span> <b class="pc-price">£621</b></span></li>
+<li class="pc-row pc-flat" style="--p:612;--c:#ECAB8B;--t:#A8532A"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Shoreditch</span> <b class="pc-price">£612</b></span></li>
+</ol>
+<h4 class="pc-band" style="--c:#1F5663"><i></i>£500–599</h4><ol class="pc-list">
+<li class="pc-row pc-flat" style="--p:595;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Tottenham Court Road</span> <b class="pc-price">£595</b></span></li>
+<li class="pc-row pc-flat" style="--p:594;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Paddington</span> <b class="pc-price">£594</b></span></li>
+<li class="pc-row pc-flat" style="--p:578;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Russell Square</span> <b class="pc-price">£578</b></span></li>
+<li class="pc-row pc-flat" style="--p:564;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Farringdon</span> <b class="pc-price">£564</b></span></li>
+<li class="pc-row pc-flat" style="--p:558;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Barbican</span> <b class="pc-price">£558</b></span></li>
+<li class="pc-row pc-flat" style="--p:542;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Marylebone</span> <b class="pc-price">£542</b></span></li>
+<li class="pc-row pc-flat" style="--p:539;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Liverpool Street</span> <b class="pc-price">£539</b></span></li>
+<li class="pc-row pc-flat" style="--p:527;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Aldgate</span> <b class="pc-price">£527</b></span></li>
+<li class="pc-row pc-flat" style="--p:520;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Embankment</span> <b class="pc-price">£520</b></span></li>
+<li class="pc-row pc-flat" style="--p:513;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Chancery Lane</span> <b class="pc-price">£513</b></span></li>
+<li class="pc-row pc-flat" style="--p:500;--c:#1F5663;--t:#1F5663"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Canary Wharf</span> <b class="pc-price">£500</b></span></li>
+</ol>
+<h4 class="pc-band" style="--c:#5C99A3"><i></i>£350–499</h4><ol class="pc-list">
+<li class="pc-row pc-flat" style="--p:486;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Waterloo</span> <b class="pc-price">£486</b></span></li>
+<li class="pc-row pc-flat" style="--p:482;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Angel</span> <b class="pc-price">£482</b></span></li>
+<li class="pc-row pc-flat" style="--p:460;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Docklands</span> <b class="pc-price">£460</b></span></li>
+<li class="pc-row pc-flat" style="--p:460;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Old Street</span> <b class="pc-price">£460</b></span></li>
+<li class="pc-row pc-flat" style="--p:454;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Kensington</span> <b class="pc-price">£454</b></span></li>
+<li class="pc-row pc-flat" style="--p:447;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Vauxhall</span> <b class="pc-price">£447</b></span></li>
+<li class="pc-row pc-pitched" style="--p:441;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Fulham</span> <b class="pc-price">£441</b></span></li>
+<li class="pc-row pc-pitched" style="--p:425;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Islington</span> <b class="pc-price">£425</b></span></li>
+<li class="pc-row pc-pitched" style="--p:413;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Hammersmith</span> <b class="pc-price">£413</b></span></li>
+<li class="pc-row pc-pitched" style="--p:412;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Chelsea</span> <b class="pc-price">£412</b></span></li>
+<li class="pc-row pc-pitched" style="--p:401;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Richmond</span> <b class="pc-price">£401</b></span></li>
+<li class="pc-row pc-pitched" style="--p:392;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Clapham</span> <b class="pc-price">£392</b></span></li>
+<li class="pc-row pc-pitched" style="--p:379;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Ealing</span> <b class="pc-price">£379</b></span></li>
+<li class="pc-row pc-pitched" style="--p:356;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Borehamwood</span> <b class="pc-price">£356</b></span></li>
+<li class="pc-row pc-pitched" style="--p:355;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Camden</span> <b class="pc-price">£355</b></span></li>
+<li class="pc-row pc-pitched" style="--p:354;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Uxbridge</span> <b class="pc-price">£354</b></span></li>
+<li class="pc-row pc-pitched" style="--p:352;--c:#5C99A3;--t:#2F6670"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Heathrow</span> <b class="pc-price">£352</b></span></li>
+</ol>
+<h4 class="pc-band" style="--c:#C4DCE0"><i></i>Under £350</h4><ol class="pc-list">
+<li class="pc-row pc-pitched pc-light" style="--p:336;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Hackney</span> <b class="pc-price">£336</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:318;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Finchley</span> <b class="pc-price">£318</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:314;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Stratford</span> <b class="pc-price">£314</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:283;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Wimbledon</span> <b class="pc-price">£283</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:282;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Watford</span> <b class="pc-price">£282</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:277;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Park Royal</span> <b class="pc-price">£277</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:255;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Harrow</span> <b class="pc-price">£255</b></span></li>
+<li class="pc-row pc-pitched pc-light" style="--p:242;--c:#C4DCE0;--t:#3A6B75"><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Croydon</span> <b class="pc-price">£242</b></span></li>
+<li class="pc-row pc-pitched pc-light pc-pinned" style="--p:219;--c:#C4DCE0;--t:#3A6B75"><span class="pc-pin">Lowest</span><i class="pc-bar"></i><span class="pc-lab"><span class="pc-name">Enfield</span> <b class="pc-price">£219</b></span></li>
+</ol>
+<p class="pc-src">Source: FreeOfficeFinder pricing tool, January 2027. Average monthly price of one desk in a private office, based on three-desk offices, typically five business centres per area. <b>FreeOfficeFinder</b></p></div></div>
+    <div class="fr-skybreak"><div class="fr-skyline" tabindex="0" role="region" aria-label="Chart: monthly desk price in each London area"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" class="fr-skysvg" style="display:block;width:100%;height:auto" role="img" aria-labelledby="fof-sky-t" font-family="Inter, sans-serif"><title id="fof-sky-t">Monthly price of a desk in a private office in each of 61 London areas, January 2027, from Mayfair at £998 down to Enfield at £219</title><desc>Each of 61 London areas is drawn as a building, and the taller the building, the higher the monthly price of one desk in a private office in January 2027. Central London areas have flat roofs and areas elsewhere in London have pitched roofs. Mayfair is highest at £998 and Enfield is lowest at £219. Every area elsewhere in London is under £500, and 35 of the 41 central London areas are £500 or more.</desc><rect width="1600" height="1080" fill="#FBF6EC"/><defs><pattern id="fof-sky-win" x="40" y="0" width="24.295" height="13" patternUnits="userSpaceOnUse"><rect x="6.17" y="4" width="3.98" height="4" fill="#fff" fill-opacity=".4"/><rect x="14.14" y="4" width="3.98" height="4" fill="#fff" fill-opacity=".4"/></pattern></defs><line x1="40" x2="1534" y1="841.0" y2="841.0" stroke="#E3D7BD" stroke-width="1.2" stroke-dasharray="2 5"/><text x="1570" y="846.0" font-size="15" font-weight="500" fill="#6B6B6B" text-anchor="end">£200</text><line x1="40" x2="1534" y1="724.0" y2="724.0" stroke="#E3D7BD" stroke-width="1.2" stroke-dasharray="2 5"/><text x="1570" y="729.0" font-size="15" font-weight="500" fill="#6B6B6B" text-anchor="end">£400</text><line x1="40" x2="1534" y1="607.0" y2="607.0" stroke="#E3D7BD" stroke-width="1.2" stroke-dasharray="2 5"/><text x="1570" y="612.0" font-size="15" font-weight="500" fill="#6B6B6B" text-anchor="end">£600</text><line x1="40" x2="1534" y1="490.0" y2="490.0" stroke="#E3D7BD" stroke-width="1.2" stroke-dasharray="2 5"/><text x="1570" y="495.0" font-size="15" font-weight="500" fill="#6B6B6B" text-anchor="end">£800</text><line x1="40" x2="1534" y1="373.0" y2="373.0" stroke="#E3D7BD" stroke-width="1.2" stroke-dasharray="2 5"/><text x="1570" y="378.0" font-size="15" font-weight="500" fill="#6B6B6B" text-anchor="end">£1,000</text><rect x="42.2" y="374.2" width="19.9" height="583.8" fill="#D6683C"/><rect x="42.2" y="374.2" width="19.9" height="583.8" fill="url(#fof-sky-win)"/><text transform="translate(58.5,366.2) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Mayfair</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£998</tspan></text><rect x="66.5" y="439.1" width="19.9" height="518.9" fill="#D6683C"/><rect x="66.5" y="439.1" width="19.9" height="518.9" fill="url(#fof-sky-win)"/><text transform="translate(82.8,431.1) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Soho</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£887</tspan></text><rect x="90.8" y="505.8" width="19.9" height="452.2" fill="#D6683C"/><rect x="90.8" y="505.8" width="19.9" height="452.2" fill="url(#fof-sky-win)"/><text transform="translate(107.1,497.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Victoria</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£773</tspan></text><rect x="115.1" y="509.9" width="19.9" height="448.1" fill="#D6683C"/><rect x="115.1" y="509.9" width="19.9" height="448.1" fill="url(#fof-sky-win)"/><text transform="translate(131.4,501.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Monument</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£766</tspan></text><rect x="139.4" y="512.2" width="19.9" height="445.8" fill="#D6683C"/><rect x="139.4" y="512.2" width="19.9" height="445.8" fill="url(#fof-sky-win)"/><text transform="translate(155.7,504.2) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Euston</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£762</tspan></text><rect x="163.7" y="521.6" width="19.9" height="436.4" fill="#D6683C"/><rect x="163.7" y="521.6" width="19.9" height="436.4" fill="url(#fof-sky-win)"/><text transform="translate(180.0,513.6) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">St James's</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£746</tspan></text><rect x="188.0" y="542.7" width="19.9" height="415.3" fill="#D6683C"/><rect x="188.0" y="542.7" width="19.9" height="415.3" fill="url(#fof-sky-win)"/><text transform="translate(204.3,534.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">King's Cross</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£710</tspan></text><rect x="212.3" y="543.8" width="19.9" height="414.2" fill="#D6683C"/><rect x="212.3" y="543.8" width="19.9" height="414.2" fill="url(#fof-sky-win)"/><text transform="translate(228.6,535.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Covent Garden</tspan><tspan font-weight="800" dx="6" fill="#B03E16">£708</tspan></text><rect x="236.5" y="549.1" width="19.9" height="408.9" fill="#ECAB8B"/><rect x="236.5" y="549.1" width="19.9" height="408.9" fill="url(#fof-sky-win)"/><text transform="translate(252.9,541.1) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Marble Arch</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£699</tspan></text><rect x="260.8" y="555.5" width="19.9" height="402.5" fill="#ECAB8B"/><rect x="260.8" y="555.5" width="19.9" height="402.5" fill="url(#fof-sky-win)"/><text transform="translate(277.2,547.5) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Bank</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£688</tspan></text><rect x="285.1" y="560.2" width="19.9" height="397.8" fill="#ECAB8B"/><rect x="285.1" y="560.2" width="19.9" height="397.8" fill="url(#fof-sky-win)"/><text transform="translate(301.5,552.2) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Southwark</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£680</tspan></text><rect x="309.4" y="560.8" width="19.9" height="397.2" fill="#ECAB8B"/><rect x="309.4" y="560.8" width="19.9" height="397.2" fill="url(#fof-sky-win)"/><text transform="translate(325.8,552.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Cannon Street</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£679</tspan></text><rect x="333.7" y="569.6" width="19.9" height="388.4" fill="#ECAB8B"/><rect x="333.7" y="569.6" width="19.9" height="388.4" fill="url(#fof-sky-win)"/><text transform="translate(350.1,561.6) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Knightsbridge</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£664</tspan></text><rect x="358.0" y="572.5" width="19.9" height="385.5" fill="#ECAB8B"/><rect x="358.0" y="572.5" width="19.9" height="385.5" fill="url(#fof-sky-win)"/><text transform="translate(374.4,564.5) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Oxford Circus</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£659</tspan></text><rect x="382.3" y="575.4" width="19.9" height="382.6" fill="#ECAB8B"/><rect x="382.3" y="575.4" width="19.9" height="382.6" fill="url(#fof-sky-win)"/><text transform="translate(398.7,567.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">London Bridge</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£654</tspan></text><rect x="406.6" y="581.3" width="19.9" height="376.7" fill="#ECAB8B"/><rect x="406.6" y="581.3" width="19.9" height="376.7" fill="url(#fof-sky-win)"/><text transform="translate(423.0,573.3) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Baker Street</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£644</tspan></text><rect x="430.9" y="582.4" width="19.9" height="375.6" fill="#ECAB8B"/><rect x="430.9" y="582.4" width="19.9" height="375.6" fill="url(#fof-sky-win)"/><text transform="translate(447.3,574.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Borough</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£642</tspan></text><rect x="455.2" y="583.0" width="19.9" height="375.0" fill="#ECAB8B"/><rect x="455.2" y="583.0" width="19.9" height="375.0" fill="url(#fof-sky-win)"/><text transform="translate(471.6,575.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Moorgate</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£641</tspan></text><rect x="479.5" y="584.8" width="19.9" height="373.2" fill="#ECAB8B"/><rect x="479.5" y="584.8" width="19.9" height="373.2" fill="url(#fof-sky-win)"/><text transform="translate(495.9,576.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Clerkenwell</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£638</tspan></text><rect x="503.8" y="584.8" width="19.9" height="373.2" fill="#ECAB8B"/><rect x="503.8" y="584.8" width="19.9" height="373.2" fill="url(#fof-sky-win)"/><text transform="translate(520.2,576.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">St Paul's</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£638</tspan></text><rect x="528.1" y="585.4" width="19.9" height="372.6" fill="#ECAB8B"/><rect x="528.1" y="585.4" width="19.9" height="372.6" fill="url(#fof-sky-win)"/><text transform="translate(544.4,577.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Holborn</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£637</tspan></text><rect x="552.4" y="592.4" width="19.9" height="365.6" fill="#ECAB8B"/><rect x="552.4" y="592.4" width="19.9" height="365.6" fill="url(#fof-sky-win)"/><text transform="translate(568.7,584.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Piccadilly</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£625</tspan></text><rect x="576.7" y="594.7" width="19.9" height="363.3" fill="#ECAB8B"/><rect x="576.7" y="594.7" width="19.9" height="363.3" fill="url(#fof-sky-win)"/><text transform="translate(593.0,586.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Westminster</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£621</tspan></text><rect x="601.0" y="600.0" width="19.9" height="358.0" fill="#ECAB8B"/><rect x="601.0" y="600.0" width="19.9" height="358.0" fill="url(#fof-sky-win)"/><text transform="translate(617.3,592.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Shoreditch</tspan><tspan font-weight="800" dx="6" fill="#A8532A">£612</tspan></text><rect x="625.3" y="609.9" width="19.9" height="348.1" fill="#1F5663"/><rect x="625.3" y="609.9" width="19.9" height="348.1" fill="url(#fof-sky-win)"/><text transform="translate(641.6,601.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Tottenham Court Road</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£595</tspan></text><rect x="649.6" y="610.5" width="19.9" height="347.5" fill="#1F5663"/><rect x="649.6" y="610.5" width="19.9" height="347.5" fill="url(#fof-sky-win)"/><text transform="translate(665.9,602.5) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Paddington</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£594</tspan></text><rect x="673.9" y="619.9" width="19.9" height="338.1" fill="#1F5663"/><rect x="673.9" y="619.9" width="19.9" height="338.1" fill="url(#fof-sky-win)"/><text transform="translate(690.2,611.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Russell Square</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£578</tspan></text><rect x="698.2" y="628.1" width="19.9" height="329.9" fill="#1F5663"/><rect x="698.2" y="628.1" width="19.9" height="329.9" fill="url(#fof-sky-win)"/><text transform="translate(714.5,620.1) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Farringdon</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£564</tspan></text><rect x="722.4" y="631.6" width="19.9" height="326.4" fill="#1F5663"/><rect x="722.4" y="631.6" width="19.9" height="326.4" fill="url(#fof-sky-win)"/><text transform="translate(738.8,623.6) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Barbican</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£558</tspan></text><rect x="746.7" y="640.9" width="19.9" height="317.1" fill="#1F5663"/><rect x="746.7" y="640.9" width="19.9" height="317.1" fill="url(#fof-sky-win)"/><text transform="translate(763.1,632.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Marylebone</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£542</tspan></text><rect x="771.0" y="642.7" width="19.9" height="315.3" fill="#1F5663"/><rect x="771.0" y="642.7" width="19.9" height="315.3" fill="url(#fof-sky-win)"/><text transform="translate(787.4,634.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Liverpool Street</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£539</tspan></text><rect x="795.3" y="649.7" width="19.9" height="308.3" fill="#1F5663"/><rect x="795.3" y="649.7" width="19.9" height="308.3" fill="url(#fof-sky-win)"/><text transform="translate(811.7,641.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Aldgate</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£527</tspan></text><rect x="819.6" y="653.8" width="19.9" height="304.2" fill="#1F5663"/><rect x="819.6" y="653.8" width="19.9" height="304.2" fill="url(#fof-sky-win)"/><text transform="translate(836.0,645.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Embankment</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£520</tspan></text><rect x="843.9" y="657.9" width="19.9" height="300.1" fill="#1F5663"/><rect x="843.9" y="657.9" width="19.9" height="300.1" fill="url(#fof-sky-win)"/><text transform="translate(860.3,649.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Chancery Lane</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£513</tspan></text><rect x="868.2" y="665.5" width="19.9" height="292.5" fill="#1F5663"/><rect x="868.2" y="665.5" width="19.9" height="292.5" fill="url(#fof-sky-win)"/><text transform="translate(884.6,657.5) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Canary Wharf</tspan><tspan font-weight="800" dx="6" fill="#1F5663">£500</tspan></text><rect x="892.5" y="673.7" width="19.9" height="284.3" fill="#5C99A3"/><rect x="892.5" y="673.7" width="19.9" height="284.3" fill="url(#fof-sky-win)"/><text transform="translate(908.9,665.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Waterloo</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£486</tspan></text><rect x="916.8" y="676.0" width="19.9" height="282.0" fill="#5C99A3"/><rect x="916.8" y="676.0" width="19.9" height="282.0" fill="url(#fof-sky-win)"/><text transform="translate(933.2,668.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Angel</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£482</tspan></text><rect x="941.1" y="688.9" width="19.9" height="269.1" fill="#5C99A3"/><rect x="941.1" y="688.9" width="19.9" height="269.1" fill="url(#fof-sky-win)"/><text transform="translate(957.5,680.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Docklands</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£460</tspan></text><rect x="965.4" y="688.9" width="19.9" height="269.1" fill="#5C99A3"/><rect x="965.4" y="688.9" width="19.9" height="269.1" fill="url(#fof-sky-win)"/><text transform="translate(981.8,680.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Old Street</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£460</tspan></text><rect x="989.7" y="692.4" width="19.9" height="265.6" fill="#5C99A3"/><rect x="989.7" y="692.4" width="19.9" height="265.6" fill="url(#fof-sky-win)"/><text transform="translate(1006.1,684.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Kensington</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£454</tspan></text><rect x="1014.0" y="696.5" width="19.9" height="261.5" fill="#5C99A3"/><rect x="1014.0" y="696.5" width="19.9" height="261.5" fill="url(#fof-sky-win)"/><text transform="translate(1030.4,688.5) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700" fill="#121212">Vauxhall</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£447</tspan></text><path d="M1038.3 958 V710.0 L1048.2 700.0 L1058.2 710.0 V958 Z" fill="#5C99A3"/><rect x="1038.3" y="710.0" width="19.9" height="248.0" fill="url(#fof-sky-win)"/><text transform="translate(1054.6,691.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Fulham</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£441</tspan></text><path d="M1062.6 958 V719.3 L1072.5 709.4 L1082.5 719.3 V958 Z" fill="#5C99A3"/><rect x="1062.6" y="719.3" width="19.9" height="238.7" fill="url(#fof-sky-win)"/><text transform="translate(1078.9,700.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Islington</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£425</tspan></text><path d="M1086.9 958 V726.4 L1096.8 716.4 L1106.8 726.4 V958 Z" fill="#5C99A3"/><rect x="1086.9" y="726.4" width="19.9" height="231.6" fill="url(#fof-sky-win)"/><text transform="translate(1103.2,707.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Hammersmith</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£413</tspan></text><path d="M1111.2 958 V726.9 L1121.1 717.0 L1131.1 726.9 V958 Z" fill="#5C99A3"/><rect x="1111.2" y="726.9" width="19.9" height="231.1" fill="url(#fof-sky-win)"/><text transform="translate(1127.5,708.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Chelsea</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£412</tspan></text><path d="M1135.5 958 V733.4 L1145.4 723.4 L1155.4 733.4 V958 Z" fill="#5C99A3"/><rect x="1135.5" y="733.4" width="19.9" height="224.6" fill="url(#fof-sky-win)"/><text transform="translate(1151.8,714.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Richmond</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£401</tspan></text><path d="M1159.8 958 V738.6 L1169.7 728.7 L1179.7 738.6 V958 Z" fill="#5C99A3"/><rect x="1159.8" y="738.6" width="19.9" height="219.4" fill="url(#fof-sky-win)"/><text transform="translate(1176.1,719.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Clapham</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£392</tspan></text><path d="M1184.1 958 V746.2 L1194.0 736.3 L1204.0 746.2 V958 Z" fill="#5C99A3"/><rect x="1184.1" y="746.2" width="19.9" height="211.8" fill="url(#fof-sky-win)"/><text transform="translate(1200.4,727.3) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Ealing</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£379</tspan></text><path d="M1208.4 958 V759.7 L1218.3 749.7 L1228.3 759.7 V958 Z" fill="#5C99A3"/><rect x="1208.4" y="759.7" width="19.9" height="198.3" fill="url(#fof-sky-win)"/><text transform="translate(1224.7,740.7) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Borehamwood</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£356</tspan></text><path d="M1232.6 958 V760.3 L1242.6 750.3 L1252.6 760.3 V958 Z" fill="#5C99A3"/><rect x="1232.6" y="760.3" width="19.9" height="197.7" fill="url(#fof-sky-win)"/><text transform="translate(1249.0,741.3) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Camden</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£355</tspan></text><path d="M1256.9 958 V760.9 L1266.9 750.9 L1276.9 760.9 V958 Z" fill="#5C99A3"/><rect x="1256.9" y="760.9" width="19.9" height="197.1" fill="url(#fof-sky-win)"/><text transform="translate(1273.3,741.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Uxbridge</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£354</tspan></text><path d="M1281.2 958 V762.0 L1291.2 752.1 L1301.2 762.0 V958 Z" fill="#5C99A3"/><rect x="1281.2" y="762.0" width="19.9" height="196.0" fill="url(#fof-sky-win)"/><text transform="translate(1297.6,743.1) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Heathrow</tspan><tspan font-weight="800" dx="6" fill="#2F6670">£352</tspan></text><path d="M1305.5 958 V771.4 L1315.5 761.4 L1325.5 771.4 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1305.5" y="771.4" width="19.9" height="186.6" fill="url(#fof-sky-win)"/><text transform="translate(1321.9,752.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Hackney</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£336</tspan></text><path d="M1329.8 958 V781.9 L1339.8 772.0 L1349.7 781.9 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1329.8" y="781.9" width="19.9" height="176.1" fill="url(#fof-sky-win)"/><text transform="translate(1346.2,763.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Finchley</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£318</tspan></text><path d="M1354.1 958 V784.3 L1364.1 774.3 L1374.0 784.3 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1354.1" y="784.3" width="19.9" height="173.7" fill="url(#fof-sky-win)"/><text transform="translate(1370.5,765.3) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Stratford</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£314</tspan></text><path d="M1378.4 958 V802.4 L1388.4 792.4 L1398.3 802.4 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1378.4" y="802.4" width="19.9" height="155.6" fill="url(#fof-sky-win)"/><text transform="translate(1394.8,783.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Wimbledon</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£283</tspan></text><path d="M1402.7 958 V803.0 L1412.7 793.0 L1422.6 803.0 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1402.7" y="803.0" width="19.9" height="155.0" fill="url(#fof-sky-win)"/><text transform="translate(1419.1,784.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Watford</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£282</tspan></text><path d="M1427.0 958 V805.9 L1437.0 796.0 L1446.9 805.9 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1427.0" y="805.9" width="19.9" height="152.1" fill="url(#fof-sky-win)"/><text transform="translate(1443.4,787.0) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Park Royal</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£277</tspan></text><path d="M1451.3 958 V818.8 L1461.3 808.8 L1471.2 818.8 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1451.3" y="818.8" width="19.9" height="139.2" fill="url(#fof-sky-win)"/><text transform="translate(1467.7,799.8) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Harrow</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£255</tspan></text><path d="M1475.6 958 V826.4 L1485.6 816.4 L1495.5 826.4 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1475.6" y="826.4" width="19.9" height="131.6" fill="url(#fof-sky-win)"/><text transform="translate(1492.0,807.4) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Croydon</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£242</tspan></text><path d="M1499.9 958 V839.8 L1509.9 829.9 L1519.8 839.8 V958 Z" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><rect x="1499.9" y="839.8" width="19.9" height="118.2" fill="url(#fof-sky-win)"/><text transform="translate(1516.3,820.9) rotate(-90)" font-size="18.5" stroke="#FBF6EC" stroke-width="5" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="600" fill="#121212">Enfield</tspan><tspan font-weight="800" dx="6" fill="#3A6B75">£219</tspan></text><rect x="40" y="958" width="1494" height="1.5" fill="#121212"/><rect x="40.2" y="198.0" width="86" height="26" rx="13" fill="#121212"/><text x="83.2" y="216.0" font-size="13" font-weight="700" letter-spacing="1.2" fill="#FBF6EC" text-anchor="middle">HIGHEST</text><line x1="53.2" x2="53.2" y1="224.0" y2="236.0" stroke="#121212" stroke-width="2"/><rect x="1435.8" y="612.0" width="86" height="26" rx="13" fill="#121212"/><text x="1478.8" y="630.0" font-size="13" font-weight="700" letter-spacing="1.2" fill="#FBF6EC" text-anchor="middle">LOWEST</text><line x1="1508.8" x2="1508.8" y1="638.0" y2="702.0" stroke="#121212" stroke-width="2"/><rect x="40" y="26" width="1520" height="4" fill="#121212"/><text x="40" y="84" font-family="'Source Serif 4', Georgia, serif" font-size="38" font-weight="700" letter-spacing="-0.35" fill="#121212">Monthly Price of a Desk in a Private Office, by London Area</text><text x="40" y="122" font-size="21" fill="#6B6B6B">January 2027, price per desk per month. Each building is one area: the taller the building, the higher the price.</text><rect x="1050" y="250" width="3" height="58" fill="#23606C"/><text x="1068" y="276" font-size="21" font-weight="700" fill="#121212">Every area elsewhere in London is under £500.</text><text x="1068" y="304" font-size="21" fill="#333">Most central London areas are £500 or more.</text><rect x="40" y="150" width="1520" height="1" fill="#E3D7BD"/><rect x="40" y="171" width="20" height="20" rx="3" fill="#D6683C"/><text x="68" y="186" font-size="18" font-weight="500" fill="#121212">£700 and over</text><rect x="214" y="171" width="20" height="20" rx="3" fill="#ECAB8B"/><text x="242" y="186" font-size="18" font-weight="500" fill="#121212">£600–699</text><rect x="360" y="171" width="20" height="20" rx="3" fill="#1F5663"/><text x="388" y="186" font-size="18" font-weight="500" fill="#121212">£500–599</text><rect x="506" y="171" width="20" height="20" rx="3" fill="#5C99A3"/><text x="534" y="186" font-size="18" font-weight="500" fill="#121212">£350–499</text><rect x="652" y="171" width="20" height="20" rx="3" fill="#C4DCE0" stroke="#7FA3AB" stroke-width="1" stroke-linejoin="round"/><text x="680" y="186" font-size="18" font-weight="500" fill="#121212">Under £350</text><rect x="1000" y="171" width="16" height="20" fill="#1F5663"/><text x="1024" y="186" font-size="16.5" fill="#444">Flat roof: central London</text><path d="M1262 191 V180 L1270 171 L1278 180 V191 Z" fill="#1F5663"/><text x="1286" y="186" font-size="16.5" fill="#444">Pitched roof: elsewhere in London</text><rect x="40" y="995" width="1520" height="1" fill="#E3D7BD"/><text x="40" y="1027" font-size="15" fill="#555">Source: FreeOfficeFinder pricing tool, January 2027. Average monthly price of one desk in a private office, based on three-desk offices, typically five business centres per area.</text><text x="1560" y="1027" font-size="16" font-weight="700" fill="#121212" text-anchor="end">FreeOfficeFinder</text></svg></div></div>
+    <p class="fr-download"><a href="https://ash23-png.github.io/london-office-prices-january-2027/freeofficefinder-london-office-prices-january-2027-chart.png" download target="_blank" rel="noopener">Download the chart as an image</a></p>
+    <ul>
+      <li>£700 and over: 8 areas</li>
+      <li>£600 to £699: 16 areas</li>
+      <li>£500 to £599: 11 areas</li>
+      <li>£350 to £499: 17 areas</li>
+      <li>Under £350: 9 areas</li>
+    </ul>
+    <p class="fr-note">Buildings with flat roofs are in central London, and buildings with pitched roofs are elsewhere in London.</p>
+  </section>
+
+  <section id="rankings">
+    <h2>Where Does Your London Area Rank?</h2>
+    <p>We ranked 61 areas across London by the monthly cost of a single desk in a private office. The top 41 most expensive locations are all in Central London.</p>
+    <div class="fr-lists">
+      <div>
+        <h3>Most expensive</h3>
+        <ol><li>Mayfair £998</li><li>Soho £887</li><li>Victoria £773</li><li>Monument £766</li><li>Euston £762</li></ol>
+      </div>
+      <div>
+        <h3>Cheapest</h3>
+        <ol><li>Enfield £219</li><li>Croydon £242</li><li>Harrow £255</li><li>Park Royal £277</li><li>Watford £282</li></ol>
+      </div>
+    </div>
+    <p>The full ranking of all 61 areas is below, with the change since July.</p>
+    <p class="fr-swipe">Swipe sideways to see every column.</p>
+    <div class="fr-tablewrap" tabindex="0" role="region" aria-label="Full ranking of 61 London areas">
+    <table class="fr-table">
+      <caption style="position:absolute;left:-9999px">London office desk prices, January 2027 and July 2026, for 61 areas</caption>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Area</th><th scope="col">Group</th><th scope="col">January 2027</th><th scope="col">July 2026</th><th scope="col">Change</th><th scope="col">Change %</th></tr></thead>
+      <tbody>
+        <tr><td>1st</td><td>Mayfair</td><td>Central London</td><td>£998</td><td>£1,006</td><td>−£8</td><td>−1%</td></tr>
+        <tr><td>2nd</td><td>Soho</td><td>Central London</td><td>£887</td><td>£901</td><td>−£14</td><td>−2%</td></tr>
+        <tr><td>3rd</td><td>Victoria</td><td>Central London</td><td>£773</td><td>£790</td><td>−£17</td><td>−2%</td></tr>
+        <tr><td>4th</td><td>Monument</td><td>Central London</td><td>£766</td><td>£825</td><td>−£59</td><td>−7%</td></tr>
+        <tr><td>5th</td><td>Euston</td><td>Central London</td><td>£762</td><td>£747</td><td>+£15</td><td>+2%</td></tr>
+        <tr><td>6th</td><td>St James&#x27;s</td><td>Central London</td><td>£746</td><td>£809</td><td>−£63</td><td>−8%</td></tr>
+        <tr><td>7th</td><td>King&#x27;s Cross</td><td>Central London</td><td>£710</td><td>£688</td><td>+£22</td><td>+3%</td></tr>
+        <tr><td>8th</td><td>Covent Garden</td><td>Central London</td><td>£708</td><td>£756</td><td>−£48</td><td>−6%</td></tr>
+        <tr><td>9th</td><td>Marble Arch</td><td>Central London</td><td>£699</td><td>£778</td><td>−£79</td><td>−10%</td></tr>
+        <tr><td>10th</td><td>Bank</td><td>Central London</td><td>£688</td><td>£751</td><td>−£63</td><td>−8%</td></tr>
+        <tr><td>11th</td><td>Southwark</td><td>Central London</td><td>£680</td><td>£642</td><td>+£38</td><td>+6%</td></tr>
+        <tr><td>12th</td><td>Cannon Street</td><td>Central London</td><td>£679</td><td>£711</td><td>−£32</td><td>−4%</td></tr>
+        <tr><td>13th</td><td>Knightsbridge</td><td>Central London</td><td>£664</td><td>£687</td><td>−£23</td><td>−3%</td></tr>
+        <tr><td>14th</td><td>Oxford Circus</td><td>Central London</td><td>£659</td><td>£748</td><td>−£89</td><td>−12%</td></tr>
+        <tr><td>15th</td><td>London Bridge</td><td>Central London</td><td>£654</td><td>£692</td><td>−£38</td><td>−6%</td></tr>
+        <tr><td>16th</td><td>Baker Street</td><td>Central London</td><td>£644</td><td>£653</td><td>−£9</td><td>−1%</td></tr>
+        <tr><td>17th</td><td>Borough</td><td>Central London</td><td>£642</td><td>£587</td><td>+£55</td><td>+9%</td></tr>
+        <tr><td>18th</td><td>Moorgate</td><td>Central London</td><td>£641</td><td>£615</td><td>+£26</td><td>+4%</td></tr>
+        <tr><td>joint 19th</td><td>Clerkenwell</td><td>Central London</td><td>£638</td><td>£558</td><td>+£80</td><td>+14%</td></tr>
+        <tr><td>joint 19th</td><td>St Paul&#x27;s</td><td>Central London</td><td>£638</td><td>£648</td><td>−£10</td><td>−2%</td></tr>
+        <tr><td>21st</td><td>Holborn</td><td>Central London</td><td>£637</td><td>£632</td><td>+£5</td><td>+1%</td></tr>
+        <tr><td>22nd</td><td>Piccadilly</td><td>Central London</td><td>£625</td><td>£625</td><td>£0</td><td>0%</td></tr>
+        <tr><td>23rd</td><td>Westminster</td><td>Central London</td><td>£621</td><td>£608</td><td>+£13</td><td>+2%</td></tr>
+        <tr><td>24th</td><td>Shoreditch</td><td>Central London</td><td>£612</td><td>£581</td><td>+£31</td><td>+5%</td></tr>
+        <tr><td>25th</td><td>Tottenham Court Road</td><td>Central London</td><td>£595</td><td>£653</td><td>−£58</td><td>−9%</td></tr>
+        <tr><td>26th</td><td>Paddington</td><td>Central London</td><td>£594</td><td>£587</td><td>+£7</td><td>+1%</td></tr>
+        <tr><td>27th</td><td>Russell Square</td><td>Central London</td><td>£578</td><td>£497</td><td>+£81</td><td>+16%</td></tr>
+        <tr><td>28th</td><td>Farringdon</td><td>Central London</td><td>£564</td><td>£548</td><td>+£16</td><td>+3%</td></tr>
+        <tr><td>29th</td><td>Barbican</td><td>Central London</td><td>£558</td><td>£599</td><td>−£41</td><td>−7%</td></tr>
+        <tr><td>30th</td><td>Marylebone</td><td>Central London</td><td>£542</td><td>£610</td><td>−£68</td><td>−11%</td></tr>
+        <tr><td>31st</td><td>Liverpool Street</td><td>Central London</td><td>£539</td><td>£472</td><td>+£67</td><td>+14%</td></tr>
+        <tr><td>32nd</td><td>Aldgate</td><td>Central London</td><td>£527</td><td>£518</td><td>+£9</td><td>+2%</td></tr>
+        <tr><td>33rd</td><td>Embankment</td><td>Central London</td><td>£520</td><td>£488</td><td>+£32</td><td>+7%</td></tr>
+        <tr><td>34th</td><td>Chancery Lane</td><td>Central London</td><td>£513</td><td>£506</td><td>+£7</td><td>+1%</td></tr>
+        <tr><td>35th</td><td>Canary Wharf</td><td>Central London</td><td>£500</td><td>£568</td><td>−£68</td><td>−12%</td></tr>
+        <tr><td>36th</td><td>Waterloo</td><td>Central London</td><td>£486</td><td>£449</td><td>+£37</td><td>+8%</td></tr>
+        <tr><td>37th</td><td>Angel</td><td>Central London</td><td>£482</td><td>£483</td><td>−£1</td><td>0%</td></tr>
+        <tr><td>joint 38th</td><td>Docklands</td><td>Central London</td><td>£460</td><td>£491</td><td>−£31</td><td>−6%</td></tr>
+        <tr><td>joint 38th</td><td>Old Street</td><td>Central London</td><td>£460</td><td>£484</td><td>−£24</td><td>−5%</td></tr>
+        <tr><td>40th</td><td>Kensington</td><td>Central London</td><td>£454</td><td>£508</td><td>−£54</td><td>−11%</td></tr>
+        <tr><td>41st</td><td>Vauxhall</td><td>Central London</td><td>£447</td><td>£483</td><td>−£36</td><td>−8%</td></tr>
+        <tr><td>42nd</td><td>Fulham</td><td>Elsewhere in London</td><td>£441</td><td>£420</td><td>+£21</td><td>+5%</td></tr>
+        <tr><td>43rd</td><td>Islington</td><td>Elsewhere in London</td><td>£425</td><td>£408</td><td>+£17</td><td>+4%</td></tr>
+        <tr><td>44th</td><td>Hammersmith</td><td>Elsewhere in London</td><td>£413</td><td>£452</td><td>−£39</td><td>−9%</td></tr>
+        <tr><td>45th</td><td>Chelsea</td><td>Elsewhere in London</td><td>£412</td><td>£433</td><td>−£21</td><td>−5%</td></tr>
+        <tr><td>46th</td><td>Richmond</td><td>Elsewhere in London</td><td>£401</td><td>£417</td><td>−£16</td><td>−4%</td></tr>
+        <tr><td>47th</td><td>Clapham</td><td>Elsewhere in London</td><td>£392</td><td>£338</td><td>+£54</td><td>+16%</td></tr>
+        <tr><td>48th</td><td>Ealing</td><td>Elsewhere in London</td><td>£379</td><td>£325</td><td>+£54</td><td>+17%</td></tr>
+        <tr><td>49th</td><td>Borehamwood</td><td>Elsewhere in London</td><td>£356</td><td>£366</td><td>−£10</td><td>−3%</td></tr>
+        <tr><td>50th</td><td>Camden</td><td>Elsewhere in London</td><td>£355</td><td>£373</td><td>−£18</td><td>−5%</td></tr>
+        <tr><td>51st</td><td>Uxbridge</td><td>Elsewhere in London</td><td>£354</td><td>£302</td><td>+£52</td><td>+17%</td></tr>
+        <tr><td>52nd</td><td>Heathrow</td><td>Elsewhere in London</td><td>£352</td><td>£296</td><td>+£56</td><td>+19%</td></tr>
+        <tr><td>53rd</td><td>Hackney</td><td>Elsewhere in London</td><td>£336</td><td>£326</td><td>+£10</td><td>+3%</td></tr>
+        <tr><td>54th</td><td>Finchley</td><td>Elsewhere in London</td><td>£318</td><td>£324</td><td>−£6</td><td>−2%</td></tr>
+        <tr><td>55th</td><td>Stratford</td><td>Elsewhere in London</td><td>£314</td><td>£294</td><td>+£20</td><td>+7%</td></tr>
+        <tr><td>56th</td><td>Wimbledon</td><td>Elsewhere in London</td><td>£283</td><td>£288</td><td>−£5</td><td>−2%</td></tr>
+        <tr><td>57th</td><td>Watford</td><td>Elsewhere in London</td><td>£282</td><td>£293</td><td>−£11</td><td>−4%</td></tr>
+        <tr><td>58th</td><td>Park Royal</td><td>Elsewhere in London</td><td>£277</td><td>£280</td><td>−£3</td><td>−1%</td></tr>
+        <tr><td>59th</td><td>Harrow</td><td>Elsewhere in London</td><td>£255</td><td>£238</td><td>+£17</td><td>+7%</td></tr>
+        <tr><td>60th</td><td>Croydon</td><td>Elsewhere in London</td><td>£242</td><td>£244</td><td>−£2</td><td>−1%</td></tr>
+        <tr><td>61st</td><td>Enfield</td><td>Elsewhere in London</td><td>£219</td><td>£218</td><td>+£1</td><td>0%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="fr-note">Prices are per desk per month. Areas with the same price share a rank.</p>
+  </section>
+
+  <section id="changes">
+    <h2>What Changed Since July</h2>
+    <p>Most prices moved only a little: 32 of the 61 areas moved by 5% or less.</p>
+    <div class="fr-lists">
+      <div>
+        <h3>Biggest rises</h3>
+        <ol><li>Heathrow +19%, from £296 to £352</li><li>Uxbridge +17%, from £302 to £354</li><li>Ealing +17%, from £325 to £379</li><li>Russell Square +16%, from £497 to £578</li><li>Clapham +16%, from £338 to £392</li></ol>
+      </div>
+      <div>
+        <h3>Biggest falls</h3>
+        <ol><li>Canary Wharf −12%, from £568 to £500</li><li>Oxford Circus −12%, from £748 to £659</li><li>Marylebone −11%, from £610 to £542</li><li>Kensington −11%, from £508 to £454</li><li>Marble Arch −10%, from £778 to £699</li></ol>
+      </div>
+    </div>
+    <p>In pounds, Russell Square rose the most (up £81 a month) and Oxford Circus fell the most (down £89 a month). Oxford Circus dropped out of the 10 most expensive areas, from 9th to 14th, and King's Cross moved in, from 13th to 7th.</p>
+  </section>
+
+  <section id="costs">
+    <h2>What an Office Costs Your Business</h2>
+    <p>Two private-office desks cost £23,952 a year in Mayfair, £9,096 in Ealing and £5,256 in Enfield. Choosing Enfield over Mayfair saves £18,696 a year.</p>
+    <div class="fr-compare three">
+      <div><b>£23,952</b><span>a year, Mayfair</span></div>
+      <div><b>£9,096</b><span>a year, Ealing</span></div>
+      <div><b>£5,256</b><span>a year, Enfield</span></div>
+    </div>
+
+    <blockquote class="fr-quote">
+      <p>If you’re choosing where to rent in London, the gap between areas is bigger than most people expect. A desk in Mayfair costs more than four times as much as one in Enfield, so it pays to compare before you sign.</p>
+      <footer>Nick Riesel, Managing Director, FreeOfficeFinder</footer>
+    </blockquote>
+
+    <ul>
+      <li><strong>Compare neighbouring areas.</strong> A desk in Marylebone typically costs £542 a month, against £659 in Oxford Circus.</li>
+      <li><strong>Look beyond central London.</strong> A desk in Ealing typically costs £379 a month, against £887 in Soho.</li>
+      <li><strong>Check before you sign.</strong> Prices can change from one quarter to the next, so compare current prices first.</li>
+    </ul>
+    <div class="fr-ctas">
+      <a class="fr-btn" href="https://www.freeofficefinder.com/pricing-tool">Check office rental prices near you</a>
+      <a class="fr-btn ghost" href="https://www.freeofficefinder.com/hub/office-space-calculator">Work out how much space you need</a>
+    </div>
+  </section>
+
+  <section id="methodology">
+    <h2>Methodology</h2>
+    <p>All prices in this report come from our pricing tool, where anyone can look them up. The tool is updated every quarter. It works out an average desk price from typically five business centres in each area, and private office prices are based on a three-desk office. Current prices are the tool's January 2027 figures [DATE TO BE ADDED]. July 2026 prices are the tool's Q3 2026 figures.</p>
+    <ul>
+      <li><strong>Desk price:</strong> the monthly price of one desk in a private office.</li>
+      <li><strong>London averages:</strong> simple averages of the area prices in each group, 41 in central London and 20 in the rest of London.</li>
+      <li><strong>Price changes:</strong> Q3 2026 (July) compared with January 2027. Prices are not adjusted for inflation.</li>
+      <li><strong>Ranks:</strong> 1st is the most expensive. Areas with the same price share a rank.</li>
+      <li><strong>Yearly cost:</strong> the monthly price of one desk multiplied by 24, for two desks over a year.</li>
+      <li><strong>Small moves:</strong> areas where the price changed by 5% or less since July.</li>
+      <li><strong>Small samples:</strong> where we list fewer than five buildings in an area, the tool uses pricing from other known centres, so treat these as a guide.</li>
+    </ul>
+    <h3>Where Our Data Comes From</h3>
+    <ul>
+      <li><strong>FreeOfficeFinder (our data):</strong> pricing tool, desk prices by quarter (2015 to 2027)</li>
+      <li><strong>FreeOfficeFinder:</strong> <a href="https://www.freeofficefinder.com/hub/research-reports/uk-office-rental-report-2026">UK Office Rental Prices 2026 by City</a>, the report with the July 2026 prices</li>
+    </ul>
+    <p class="fr-data"><a href="https://ash23-png.github.io/london-office-prices-january-2027/freeofficefinder-london-office-prices-january-2027.csv" target="_blank" rel="noopener">See the full dataset &rarr;</a> <span>All the figures behind this report.</span></p>
+    <p class="fr-credit">Journalists and bloggers are welcome to use our findings, with credit and a link to FreeOfficeFinder.</p>
+  </section>
+
+</article>
+<script>
+(function(){
+var wrap=document.querySelector('.fof-report .fr-tablewrap');if(!wrap)return;
+var table=wrap.querySelector('table.fr-table');if(!table||!table.tBodies[0])return;
+var tbody=table.tBodies[0],rows=[].slice.call(tbody.rows);if(!rows.length)return;
+var heads=[].slice.call(table.tHead.rows[0].cells);
+function num(t){var s=t.replace(/[\u2212\u2013]/g,'-').replace(/[^0-9.\-]/g,'');return s===''||s==='-'?0:parseFloat(s)}
+function norm(s){return s.toLowerCase().replace(/[\u2019'`.]/g,'')}
+rows.forEach(function(r,i){var c=r.cells;r._d={i:i,rank:num(c[0].textContent.replace(/^joint\s*/,'')),name:c[1].textContent,key:norm(c[1].textContent),jan:num(c[3].textContent),jul:num(c[4].textContent),chg:num(c[5].textContent),pct:num(c[6].textContent)}});
+var none=document.createElement('tr');none.hidden=true;none.innerHTML='<td class="fr-none" colspan="7">No areas match</td>';tbody.appendChild(none);
+var tools=document.createElement('div');tools.className='fr-tools';
+tools.innerHTML='<div class="fr-search"><label for="fr-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search areas</label><input id="fr-q" type="search" placeholder="Search areas" autocomplete="off" spellcheck="false"></div><p class="fr-count" role="status" aria-live="polite"></p><button type="button" class="fr-clear" hidden>Clear</button>';
+wrap.parentNode.insertBefore(tools,wrap.previousElementSibling&&wrap.previousElementSibling.classList.contains('fr-swipe')?wrap.previousElementSibling:wrap);
+var q=tools.querySelector('input'),cnt=tools.querySelector('.fr-count'),clr=tools.querySelector('.fr-clear');
+var keys=['rank','name',null,'jan','jul','chg','pct'],first=[1,1,0,-1,-1,-1,-1];
+var st={k:'rank',d:1};
+heads.forEach(function(th,i){if(!keys[i])return;var t=th.textContent;th.textContent='';var b=document.createElement('button');b.type='button';b.textContent=t;th.appendChild(b);
+ b.addEventListener('click',function(){if(st.k===keys[i])st.d=-st.d;else{st.k=keys[i];st.d=first[i]}go()});th._k=keys[i]});
+function mark(td,name,term){td.textContent='';var idx=term?name.toLowerCase().indexOf(term.toLowerCase()):-1;
+ if(idx<0){td.textContent=name;return}
+ td.appendChild(document.createTextNode(name.slice(0,idx)));var m=document.createElement('mark');m.textContent=name.slice(idx,idx+term.length);td.appendChild(m);td.appendChild(document.createTextNode(name.slice(idx+term.length)))}
+function go(){var term=q.value.trim(),nk=norm(term),n=0;
+ rows.slice().sort(function(a,b){var x=a._d[st.k],y=b._d[st.k],c=typeof x==='string'?x.localeCompare(y):x-y;return c?c*st.d:a._d.i-b._d.i})
+ .forEach(function(r){tbody.insertBefore(r,none);var hit=!nk||r._d.key.indexOf(nk)>-1;r.hidden=!hit;if(hit)n++;mark(r.cells[1],r._d.name,hit?term:'')});
+ none.hidden=n>0;
+ heads.forEach(function(th){if(!th._k)return;if(th._k===st.k)th.setAttribute('aria-sort',st.d>0?'ascending':'descending');else th.removeAttribute('aria-sort')});
+ cnt.textContent=n===rows.length?'61 areas':n+' of 61 areas';
+ clr.hidden=!(nk||st.k!=='rank'||st.d!==1)}
+q.addEventListener('input',go);
+q.addEventListener('keydown',function(e){if(e.key==='Escape'&&q.value){q.value='';go()}});
+clr.addEventListener('click',function(){q.value='';st.k='rank';st.d=1;go();q.focus()});
+wrap.classList.add('fr-enh');go();
+})();
+</script>
+<script>(function(){var w=document.querySelector('.fof-report .fr-skyline');if(!w)return;var b=w.parentNode;function u(){b.classList.toggle('is-end',w.scrollLeft+w.clientWidth>=w.scrollWidth-4)}w.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u()})();</script>
+
+
+</body>
+</html>
