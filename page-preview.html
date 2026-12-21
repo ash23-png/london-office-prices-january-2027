@@ -23,18 +23,19 @@
 .fof-report a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
 .fof-report section{scroll-margin-top:90px}
 .fof-report .fr-kicker{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
-.fof-report h2{font-size:clamp(26px,4.4vw,34px);line-height:1.15;margin:56px 0 16px;padding-top:18px;border-top:3px solid var(--ink)}
+.fof-report h2{font-size:clamp(26px,4.4vw,34px);line-height:1.15;margin:56px 0 16px;padding-top:20px;position:relative}
+.fof-report h2::before{content:"";position:absolute;top:0;left:0;width:44px;height:4px;border-radius:2px;background:var(--coral)}
 .fof-report h3{font-size:22px;line-height:1.25;margin:32px 0 10px}
 
 .fof-report .fr-hero{margin:24px 0 0;padding:28px 24px 24px;background:var(--paper);border:1px solid var(--paper-line);border-radius:12px;background-image:radial-gradient(rgba(120,100,70,.06) 1px,transparent 1px);background-size:6px 6px}
 .fof-report .fr-hero h1{font-size:clamp(32px,6vw,48px);line-height:1.08;margin:0 0 16px}
 .fof-report .fr-lede{font-size:19px;line-height:1.55;color:var(--ink);margin:0 0 12px}
 .fof-report .fr-byline{font-size:13px;color:var(--muted);margin:16px 0 0}
-.fof-report .fr-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0 0}
-.fof-report .fr-stat{background:#fff;border:1px solid var(--paper-line);border-radius:10px;padding:14px 14px 12px}
-.fof-report .fr-stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:32px;line-height:1.05;color:var(--teal);font-weight:700;margin-bottom:6px}
-.fof-report .fr-stat.hot b{color:var(--coral)}
-.fof-report .fr-stat span{display:block;font-size:13px;line-height:1.4;color:var(--body)}
+.fof-report .fr-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:22px 0 0;background:rgba(255,255,255,.28);border-radius:12px;overflow:hidden}
+.fof-report .fr-stat{background:var(--teal);border:0;border-radius:0;padding:16px 14px 14px}
+.fof-report .fr-stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:32px;line-height:1.05;color:#fff;font-weight:700;margin-bottom:6px}
+.fof-report .fr-stat.hot b{color:#FFC2A3}
+.fof-report .fr-stat span{display:block;font-size:13px;line-height:1.4;color:rgba(255,255,255,.92)}
 
 .fof-report .fr-nav{margin:20px 0 0;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .fof-report .fr-nav p{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -46,7 +47,7 @@
 .fof-report .fr-findings{list-style:none;padding:0;margin:0;counter-reset:f}
 .fof-report .fr-findings li{counter-increment:f;position:relative;padding:14px 0 14px 46px;border-bottom:1px solid var(--rule);margin:0}
 .fof-report .fr-findings li::before{content:counter(f);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:15px;line-height:30px;text-align:center}
-.fof-report .fr-box{margin:24px 0;padding:18px 20px 6px;background:#F7F9F9;border-left:4px solid var(--teal);border-radius:0 8px 8px 0}
+.fof-report .fr-box{margin:24px 0;padding:20px 22px 8px;background:var(--teal-soft);border:0;border-radius:14px}
 .fof-report .fr-box h3{font-size:18px;margin:0 0 10px}
 .fof-report .fr-box li{font-size:15.5px}
 
@@ -97,7 +98,8 @@
 .fof-report .b-top{background:var(--teal);color:#fff}
 .fof-report .fr-city p{margin:0;font-size:15px;line-height:1.55}
 
-.fof-report .fr-quote{margin:28px 0;padding:22px 24px;background:var(--paper);border-left:4px solid var(--coral);border-radius:0 10px 10px 0}
+.fof-report .fr-quote{position:relative;margin:28px 0;padding:44px 26px 22px;background:var(--paper);border:1px solid var(--paper-line);border-radius:14px}
+.fof-report .fr-quote::before{content:"\201C";position:absolute;top:6px;left:22px;font-family:"Source Serif 4",Georgia,serif;font-size:76px;line-height:1;color:var(--coral)}
 .fof-report .fr-quote p{font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.45;color:var(--ink);margin:0 0 12px}
 .fof-report .fr-quote p+footer{margin-top:4px}
 .fof-report .fr-quote footer{font-size:14px;color:var(--muted)}
@@ -252,7 +254,7 @@
   <header class="fr-hero">
     <p class="fr-kicker">FreeOfficeFinder research · January 2027</p>
     <h1>The True Cost of Renting an Office Across London</h1>
-    <p class="fr-lede"><strong>Central London is still the most expensive place in the capital to rent an office, but prices have moved both ways since July.</strong></p>
+    <p class="fr-lede"><strong>Central London is still the priciest place to rent an office in the capital, but prices have moved both ways since July.</strong></p>
     <p>This report looks at which London areas are the most and least expensive for a desk in a private office, and how prices have changed since July across 61 areas of London.</p>
     <div class="fr-stats">
       <div class="fr-stat hot"><b>£998</b><span>monthly price of a desk in Mayfair, the most expensive in our study</span></div>
@@ -265,8 +267,8 @@
 
   <div class="fr-box">
     <h3>How We Did This</h3>
-    <p>Our research uses our own pricing tool, which has recorded desk prices across the office centres we list every quarter since 2015. The latest figures are for January 2027, and we compared them with July 2026 for the same 61 London areas.</p>
-    <p>Full details are provided in the <a href="#methodology">methodology</a> at the end of this report.</p>
+    <p>The prices come from our own pricing tool. Every quarter since 2015 it has recorded desk prices across the office centres we list. The latest figures are for January 2027, and we compared them with July 2026 for the same 61 London areas.</p>
+    <p>The <a href="#methodology">methodology</a> at the end of this report has the full details.</p>
   </div>
 
   <nav class="fr-nav" aria-label="On this page">
@@ -275,9 +277,9 @@
       <li><a href="#key-findings">Key findings</a></li>
       <li><a href="#london">London</a></li>
       <li><a href="#price-skyline">Prices area by area</a></li>
-      <li><a href="#rankings">How your area ranks</a></li>
+      <li><a href="#rankings">How your area compares</a></li>
       <li><a href="#changes">What changed since July</a></li>
-      <li><a href="#costs">What it costs you</a></li>
+      <li><a href="#costs">What it means for you</a></li>
       <li><a href="#methodology">Methodology</a></li>
     </ul>
   </nav>
@@ -285,7 +287,7 @@
   <section id="key-findings">
     <h2>Key Findings</h2>
     <ol class="fr-findings">
-      <li>A desk in Mayfair costs more than four times as much as one in Enfield, at £998 a month, against £219.</li>
+      <li>Mayfair is the most expensive area at £998 a desk a month. That is more than four times the price in Enfield, the cheapest, at £219.</li>
       <li>The 41 most expensive areas are all in central London, and the 20 cheapest are all outside it.</li>
       <li>A desk in central London costs £624 a month, against £340 elsewhere in London.</li>
       <li>Since July, 33 areas got cheaper and 27 got more expensive. One, Piccadilly, stayed at £625.</li>
@@ -295,10 +297,10 @@
   </section>
 
   <section id="london">
-    <h2>Central London: Still the Capital's Most Expensive Place to Rent an Office</h2>
+    <h2>Central London Still Has the Highest Office Prices in the Capital</h2>
     <p>At the top end, a desk in Mayfair costs £998 a month. Outside central London, the most expensive area is Fulham (£441).</p>
 
-    <h3>Central London Costs Almost Double the Rest of the Capital</h3>
+    <h3>A Desk in Central London Costs Nearly Twice as Much</h3>
     <div class="fr-compare">
       <div><b>£624</b><span>average monthly price of a desk in central London</span></div>
       <div><b>£340</b><span>average monthly price of a desk elsewhere in London</span></div>
@@ -397,8 +399,8 @@
   </section>
 
   <section id="rankings">
-    <h2>Where Does Your London Area Rank?</h2>
-    <p>We ranked 61 areas across London by the monthly cost of a single desk in a private office. The top 41 most expensive locations are all in Central London.</p>
+    <h2>How Does Your London Area Compare?</h2>
+    <p>We ranked all 61 areas by the monthly price of one desk in a private office. The 41 most expensive are all in central London.</p>
     <div class="fr-lists">
       <div>
         <h3>Most expensive</h3>
@@ -500,8 +502,8 @@
   </section>
 
   <section id="costs">
-    <h2>What an Office Costs Your Business</h2>
-    <p>Two private-office desks cost £23,952 a year in Mayfair, £9,096 in Ealing and £5,256 in Enfield. Choosing Enfield over Mayfair saves £18,696 a year.</p>
+    <h2>What This Means for Your Business</h2>
+    <p>Two private-office desks for a year would cost £23,952 in Mayfair, £9,096 in Ealing and £5,256 in Enfield. Choosing Enfield over Mayfair saves £18,696 a year.</p>
     <div class="fr-compare three">
       <div><b>£23,952</b><span>a year, Mayfair</span></div>
       <div><b>£9,096</b><span>a year, Ealing</span></div>
@@ -514,7 +516,7 @@
     </blockquote>
 
     <ul>
-      <li><strong>Compare neighbouring areas.</strong> A desk in Marylebone typically costs £542 a month, against £659 in Oxford Circus.</li>
+      <li><strong>Look at the area next door.</strong> A desk in Marylebone typically costs £542 a month, against £659 in Oxford Circus.</li>
       <li><strong>Look beyond central London.</strong> A desk in Ealing typically costs £379 a month, against £887 in Soho.</li>
       <li><strong>Check before you sign.</strong> Prices can change from one quarter to the next, so compare current prices first.</li>
     </ul>
@@ -526,15 +528,15 @@
 
   <section id="methodology">
     <h2>Methodology</h2>
-    <p>All prices in this report come from our pricing tool, where anyone can look them up. The tool is updated every quarter. It works out an average desk price from typically five business centres in each area, and private office prices are based on a three-desk office. Current prices are the tool's January 2027 figures. July 2026 prices are the tool's Q3 2026 figures.</p>
+    <p>Every price here comes from our pricing tool, which anyone can use to check them. It is updated each quarter. Each area's price is an average from typically five business centres, and private office prices are based on a three-desk office. Current prices are the tool's January 2027 figures. July 2026 prices are the tool's Q3 2026 figures.</p>
     <ul>
-      <li><strong>Desk price:</strong> the monthly price of one desk in a private office.</li>
-      <li><strong>London averages:</strong> simple averages of the area prices in each group, 41 in central London and 20 in the rest of London.</li>
-      <li><strong>Price changes:</strong> Q3 2026 (July) compared with January 2027. Prices are not adjusted for inflation.</li>
+      <li><strong>Desk price:</strong> what one desk in a private office costs per month.</li>
+      <li><strong>London averages:</strong> the average of the area prices in each group: 41 areas in central London and 20 elsewhere in London.</li>
+      <li><strong>Price changes:</strong> the Q3 2026 (July) price against the January 2027 price, not adjusted for inflation.</li>
       <li><strong>Ranks:</strong> 1st is the most expensive. Areas with the same price share a rank.</li>
       <li><strong>Yearly cost:</strong> the monthly price of one desk multiplied by 24, for two desks over a year.</li>
       <li><strong>Small moves:</strong> areas where the price changed by 5% or less since July.</li>
-      <li><strong>Small samples:</strong> where we list fewer than five buildings in an area, the tool uses pricing from other known centres, so treat these as a guide.</li>
+      <li><strong>Small samples:</strong> where we list fewer than five buildings in an area, the tool fills the gap with prices from other known centres, so treat the figure as a guide.</li>
     </ul>
     <h3>Where Our Data Comes From</h3>
     <ul>
@@ -542,7 +544,7 @@
       <li><strong>FreeOfficeFinder:</strong> <a href="https://www.freeofficefinder.com/hub/research-reports/uk-office-rental-report-2026">UK Office Rental Prices 2026 by City</a>, the report with the July 2026 prices</li>
     </ul>
     <p class="fr-data"><a href="https://ash23-png.github.io/london-office-prices-january-2027/freeofficefinder-london-office-prices-january-2027.csv" target="_blank" rel="noopener">See the full dataset &rarr;</a> <span>All the figures behind this report.</span></p>
-    <p class="fr-credit">Journalists and bloggers are welcome to use our findings, with credit and a link to FreeOfficeFinder.</p>
+    <p class="fr-credit">Journalists and bloggers are free to use these findings. Please credit FreeOfficeFinder and include a link.</p>
   </section>
 
 </article>
@@ -581,7 +583,6 @@ wrap.classList.add('fr-enh');go();
 })();
 </script>
 <script>(function(){var w=document.querySelector('.fof-report .fr-skyline');if(!w)return;var b=w.parentNode;function u(){b.classList.toggle('is-end',w.scrollLeft+w.clientWidth>=w.scrollWidth-4)}w.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u()})();</script>
-
 
 </body>
 </html>
